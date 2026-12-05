@@ -2,7 +2,7 @@
   "month": "2026-12",
   "start": "2026-12-01",
   "end": "2026-12-04",
-  "fetchedAt": "2026-12-05T02:18:59Z",
+  "fetchedAt": "2026-12-05T02:30:59Z",
   "source": {
     "label": "Navicat 查询导出快照 · 同步后刷新网页读取",
     "mode": "snapshot",
@@ -31,54 +31,54 @@
   "rows": [
     {
       "region": "全国",
-      "gmv": 3538855.42,
-      "storeDays": 3481,
-      "storeAverage": 1016.6203447285263,
+      "gmv": 5613512.48,
+      "storeDays": 3515,
+      "storeAverage": 1597.0163527738264,
       "status": "OK",
-      "operatingStores": 879,
+      "operatingStores": 885,
       "operatingStoresDate": "2026-12-04"
     },
     {
       "region": "北区",
-      "gmv": 760215.82,
-      "storeDays": 827,
-      "storeAverage": 919.2452478839177,
+      "gmv": 1232279.68,
+      "storeDays": 841,
+      "storeAverage": 1465.2552675386444,
       "status": "OK",
-      "operatingStores": 209,
+      "operatingStores": 212,
       "operatingStoresDate": "2026-12-04"
     },
     {
       "region": "西区",
-      "gmv": 1017747.82,
-      "storeDays": 966,
-      "storeAverage": 1053.5691718426501,
+      "gmv": 1616418.67,
+      "storeDays": 971,
+      "storeAverage": 1664.6948197734293,
       "status": "OK",
       "operatingStores": 244,
       "operatingStoresDate": "2026-12-04"
     },
     {
       "region": "南区",
-      "gmv": 1043536.93,
-      "storeDays": 968,
-      "storeAverage": 1078.0340185950413,
+      "gmv": 1546353.17,
+      "storeDays": 981,
+      "storeAverage": 1576.3029255861366,
       "status": "OK",
-      "operatingStores": 243,
+      "operatingStores": 246,
       "operatingStoresDate": "2026-12-04"
     },
     {
       "region": "四川地区",
-      "gmv": 493032.97,
+      "gmv": 825706.66,
       "storeDays": 428,
-      "storeAverage": 1151.946191588785,
+      "storeAverage": 1929.2211682242992,
       "status": "OK",
       "operatingStores": 108,
       "operatingStoresDate": "2026-12-04"
     },
     {
       "region": "江苏地区",
-      "gmv": 224321.88,
-      "storeDays": 292,
-      "storeAverage": 768.2256164383562,
+      "gmv": 392754.3,
+      "storeDays": 294,
+      "storeAverage": 1335.8989795918367,
       "status": "OK",
       "operatingStores": 75,
       "operatingStoresDate": "2026-12-04"
