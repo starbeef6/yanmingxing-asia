@@ -2,7 +2,7 @@
   "month": "2026-12",
   "start": "2026-12-01",
   "end": "2026-12-08",
-  "fetchedAt": "2026-12-09T02:06:59Z",
+  "fetchedAt": "2026-12-09T02:18:59Z",
   "source": {
     "label": "Navicat 查询导出快照 · 同步后刷新网页读取",
     "mode": "snapshot",
@@ -31,54 +31,54 @@
   "rows": [
     {
       "region": "全国",
-      "gmv": 11459982.08,
-      "storeDays": 7015,
-      "storeAverage": 1633.6396407697791,
+      "gmv": 12005879.48,
+      "storeDays": 7019,
+      "storeAverage": 1710.4829006981051,
       "status": "OK",
       "operatingStores": 888,
       "operatingStoresDate": "2026-12-08"
     },
     {
       "region": "北区",
-      "gmv": 2487062.98,
-      "storeDays": 1673,
-      "storeAverage": 1486.5887507471607,
+      "gmv": 2612854.63,
+      "storeDays": 1674,
+      "storeAverage": 1560.8450597371566,
       "status": "OK",
       "operatingStores": 213,
       "operatingStoresDate": "2026-12-08"
     },
     {
       "region": "西区",
-      "gmv": 3327525.82,
+      "gmv": 3485621.99,
       "storeDays": 1939,
-      "storeAverage": 1716.1040845796801,
+      "storeAverage": 1797.6389840123775,
       "status": "OK",
       "operatingStores": 245,
       "operatingStoresDate": "2026-12-08"
     },
     {
       "region": "南区",
-      "gmv": 3169987.45,
-      "storeDays": 1959,
-      "storeAverage": 1618.1661306789179,
+      "gmv": 3300824.35,
+      "storeDays": 1962,
+      "storeAverage": 1682.3773445463812,
       "status": "OK",
       "operatingStores": 247,
       "operatingStoresDate": "2026-12-08"
     },
     {
       "region": "四川地区",
-      "gmv": 1695549.57,
+      "gmv": 1781857.1,
       "storeDays": 854,
-      "storeAverage": 1985.4210421545667,
+      "storeAverage": 2086.483723653396,
       "status": "OK",
       "operatingStores": 107,
       "operatingStoresDate": "2026-12-08"
     },
     {
       "region": "江苏地区",
-      "gmv": 779856.26,
+      "gmv": 824721.41,
       "storeDays": 590,
-      "storeAverage": 1321.7902711864406,
+      "storeAverage": 1397.8328983050847,
       "status": "OK",
       "operatingStores": 76,
       "operatingStoresDate": "2026-12-08"
