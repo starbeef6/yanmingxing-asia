@@ -2,7 +2,7 @@
   "month": "2026-12",
   "start": "2026-12-01",
   "end": "2026-12-10",
-  "fetchedAt": "2026-12-11T23:54:59Z",
+  "fetchedAt": "2026-12-12T00:06:59Z",
   "source": {
     "label": "Navicat 查询导出快照 · 同步后刷新网页读取",
     "mode": "snapshot",
@@ -35,7 +35,7 @@
       "storeDays": 8770,
       "storeAverage": 1704.833558722919,
       "status": "OK",
-      "operatingStores": 888,
+      "operatingStores": 887,
       "operatingStoresDate": "2026-12-10"
     },
     {
@@ -62,7 +62,7 @@
       "storeDays": 2450,
       "storeAverage": 1683.0012775510204,
       "status": "OK",
-      "operatingStores": 247,
+      "operatingStores": 246,
       "operatingStoresDate": "2026-12-10"
     },
     {
