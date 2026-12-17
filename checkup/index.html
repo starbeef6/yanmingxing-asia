@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f9f6">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="release" content="54d37904b9fb">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; img-src 'self' data:; connect-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'none'; object-src 'none'">
+<title>门店体检表 · 熊大爷</title>
+<link rel="icon" type="image/png" href="./panda.png">
+<link rel="stylesheet" href="./style.css?v=54d37904b9fb">
+<script type="module" src="./main.js?v=54d37904b9fb"></script>
+</head>
+<body>
+<div class="shell">
+  <nav class="navigation" aria-label="工作台导航">
+    <a href="../"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>返回工作台</a>
+    <button type="button" id="lock" hidden>退出查看</button>
+    <span id="privacy"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.1"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg>内部查阅</span>
+  </nav>
+  <main>
+    <section id="gate" aria-labelledby="access-title">
+      <div class="gate-title"><div><p class="brand">熊大爷</p><h1 id="access-title">门店体检表</h1></div>
+        <img class="panda" width="91" height="76" src="./panda.png" alt="熊大爷标志"></div>
+      <div class="mountains" aria-hidden="true">
+        <svg viewBox="0 0 850 395" preserveAspectRatio="xMaxYMax slice" focusable="false">
+          <defs>
+            <linearGradient id="wash" x1="0" x2="0" y1="0" y2="1">
+              <stop stop-color="#75968a" stop-opacity=".35"/><stop offset=".92" stop-color="#e9f0ec" stop-opacity=".08"/>
+            </linearGradient>
+            <linearGradient id="closer" x1=".2" y1="0" x2=".8" y2="1">
+              <stop stop-color="#3e7061" stop-opacity=".22"/><stop offset="1" stop-color="#87aa9b" stop-opacity=".12"/>
+            </linearGradient>
+            <linearGradient id="fine"><stop stop-color="#fdfdfa" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+            <mask id="fog"><rect width="850" height="395" fill="url(#fine)"/></mask>
+          </defs>
+          <g mask="url(#fog)">
+            <circle cx="665" cy="143" r="33" fill="#c94430" opacity=".76"/>
+            <path fill="url(#wash)" d="M0 363Q146 316 250 324T411 268L470 251 494 232 515 227 527 213 546 216 566 200 584 201 605 193 633 202 649 194 674 177 692 179 702 160 709 164 722 143 731 140 740 144 755 124 760 134 769 130 779 144 794 140 803 159 850 177V395H0Z"/>
+            <path fill="url(#wash)" opacity=".69" d="M100 370L391 310 464 293 496 267 523 253 553 256 564 246 584 239 612 216 630 227 635 225 667 201 686 199 700 187 710 189 731 173 744 183 772 149 803 127 810 109 829 105 850 79V395H100Z"/>
+            <path fill="url(#closer)" d="M0 395V374Q127 332 254 350T424 335Q476 305 516 306L564 289 615 291 660 259 678 262 693 251 716 247 741 234 775 224 790 213 805 214 835 195 850 192V395Z"/>
+            <path fill="url(#wash)" d="M0 395V363L84 355 118 361 137 353 150 354 173 336 223 330 239 318 249 320 268 305 288 312 308 299 339 289 353 290 371 281 383 280 398 290 417 284 461 298 506 312 576 326 635 319 850 339V395Z"/>
+            <path fill="url(#closer)" d="M850 238 812 242 790 265 773 262 762 273 749 271 714 299 688 296 648 326 622 328 587 343 542 348Q450 344 280 395H850Z"/>
+            <path stroke="#526e63" stroke-width="1.35" fill="none" opacity=".72" d="M542 154q8-3 15 3 4-10 13-10m-65 21q6-2 11 2 4-8 10-7m39-26q6-1 10 3 2-6 8-8"/>
+          </g>
+        </svg>
+      </div>
+      <form id="unlock" autocomplete="off">
+        <p class="access-desc">查看一家店的营业额、成本和利润，<br>下载这家店的单日或近七天报告。</p>
+        <label for="code">内部访问码</label>
+        <div class="pass"><input id="code" type="password" autocomplete="off" placeholder="请输入访问码" autocapitalize="off" spellcheck="false" required aria-describedby="gate-error">
+          <button type="button" id="see" aria-pressed="false" aria-label="显示访问码"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M3 3l18 18"/></svg></button>
+        </div>
+        <button class="primary" id="enter" type="submit">进入查询<svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <p id="gate-error" role="alert"></p>
+      </form>
+      <noscript>请在启用 JavaScript 的浏览器中打开体检表。</noscript>
+    </section>
+    <article id="viewer" hidden>
+      <header class="mast">
+        <div class="mast-copy"><div class="identity"><span class="brand">熊大爷</span><span id="shopName"></span><span id="sn"></span></div><h1 id="heading" tabindex="-1">门店体检表</h1></div>
+        <img width="85" height="71" class="panda" src="./panda.png" alt="熊大爷标志">
+      </header>
+      <div class="finder">
+        <div class="search">
+          <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="M16 16l5 5"/></svg>
+          <input id="query" placeholder="输入店名或门店编号，跨大区查找" aria-label="搜索门店" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="region" hidden>按大区找店</button>
+          <button type="button" id="clear" aria-label="清空搜索" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+        </div>
+        <button type="button" id="download" class="primary" hidden disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>下载本店 PDF</span></button>
+      </div>
+      <p id="feedback" class="message" role="status" aria-live="polite"></p>
+      <section id="catalog" aria-labelledby="catalog-title">
+        <div class="subheading"><h2 id="catalog-title"></h2><button type="button" class="back" id="back" hidden>返回上一级</button></div>
+        <ul id="choices"></ul>
+        <button type="button" id="more" class="extra" hidden>继续查看</button>
+      </section>
+      <section id="report" hidden aria-labelledby="heading"></section>
+    </article>
+  </main>
+</div>
+</body></html>
