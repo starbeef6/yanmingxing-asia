@@ -15,7 +15,7 @@ button svg,a svg,.navigation svg,.search svg{height:19px;width:19px;fill:none;st
 button.primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:white;border:1px solid var(--green);font-size:15px;font-weight:600;border-radius:8px;padding:0 18px;min-height:46px;white-space:nowrap;transition:background .2s}
 button.primary:hover{background:#08493e}
 .shell{width:min(1060px,calc(100% - 64px));margin:0 auto 48px}
-.navigation,.navigation a,.navigation span,.gate-title,.mast,.finder,.subheading,.timing,.switch,.secname,.identity,.search,.pass,#choices button,.share>div,footer{display:flex;align-items:center}
+.navigation,.navigation a,.navigation span,.gate-title,.mast,.finder,.subheading,.timing,.switch,.secname,.identity,.search,#choices button,.share>div,footer{display:flex;align-items:center}
 .navigation,.gate-title,.mast,.subheading,.timing,.secname,.share>div,footer{justify-content:space-between}
 .navigation{height:66px;font-size:14px;color:var(--muted);font-weight:500}
 .navigation a,.navigation span{gap:7px}
@@ -30,16 +30,15 @@ main{display:block}
 h1{font-family:var(--serif);letter-spacing:.026em;font-size:clamp(34px,5.2vw,54px);line-height:1.25;margin-top:7px;font-weight:800}
 .mountains{position:absolute;z-index:-1;inset:0;pointer-events:none;display:flex;align-items:end;justify-content:end}
 .mountains svg{width:100%;height:auto;display:block}
-#unlock{max-width:362px}
-.access-desc{margin:22px 0 32px;color:var(--muted);font-size:16px;line-height:1.85}
-#unlock label{font-size:14px;font-weight:600}
-.pass,.search{border:1px solid #b4c4be;background:#fffffff5;border-radius:8px}
-.pass:focus-within,.search:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #0c604e10}
-.pass{margin-top:7px}
-.pass input,.search input{width:0;min-width:0;flex:1;font-size:16px;outline:none;min-height:45px;line-height:1.2;padding:0 12px}
-.pass button,.search button{min-width:42px;min-height:42px;display:grid;place-items:center;color:var(--muted)}
-#see[aria-pressed="false"] .slash{display:none}
-#enter{width:100%;margin-top:16px;min-height:47px}
+#welcome{max-width:348px}
+#opening{font-size:16px;color:var(--muted);padding:40px 0}
+.access-desc{margin:22px 0 22px;color:var(--muted);font-size:16px;line-height:1.85}
+.search{border:1px solid #b4c4be;background:#fffffff5;border-radius:8px}
+.search:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #0c604e10}
+.search input{width:0;min-width:0;flex:1;font-size:16px;outline:none;min-height:45px;line-height:1.2;padding:0 12px}
+.search button{min-width:42px;min-height:42px;display:grid;place-items:center;color:var(--muted)}
+#enter,#retry{min-height:47px;padding:0 22px}
+#gate-error.signed-out{color:var(--green)}
 #gate-error{font-size:14px;min-height:24px;color:var(--red);margin-top:10px}
 #viewer{padding:clamp(20px,4vw,46px) clamp(22px,4.6vw,55px) 32px}
 .mast{padding-bottom:19px;border-bottom:2px solid var(--ink)}
@@ -162,8 +161,7 @@ body{background:var(--base);font-size:15px}
 #sn{font-size:13px;color:var(--muted);letter-spacing:.08em}
 #gate{border:1px solid var(--line);border-top:4px solid var(--green);border-radius:20px;max-width:1100px;margin:auto}
 #gate h1{font-size:clamp(36px,4.2vw,56px)}
-.pass{border-radius:11px;border-color:#cfd6ce}
-#enter{border-radius:10px}
+#enter,#retry{border-radius:10px}
 .finder{margin:24px 0 0;gap:12px;align-items:stretch}
 .search{border:1px solid #d3dbd1;border-radius:11px;background:var(--paper);min-height:49px;padding-inline:16px 6px}
 .search input{font-size:15px;line-height:1.4}

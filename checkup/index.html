@@ -6,25 +6,26 @@
 <meta name="theme-color" content="#f7f6f0">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="release" content="6ceb04f5d385">
+<meta name="release" content="c45879042fe9">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; img-src 'self' data:; connect-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'none'; object-src 'none'">
 <title>门店体检表 · 熊大爷</title>
 <link rel="icon" type="image/png" href="./panda.png">
-<link rel="stylesheet" href="./style.css?v=6ceb04f5d385">
-<script type="module" src="./main.js?v=6ceb04f5d385"></script>
+<link rel="stylesheet" href="./style.css?v=c45879042fe9">
+<script type="module" src="./main.js?v=c45879042fe9"></script>
 </head>
 <body>
 <div class="shell">
   <nav class="navigation" aria-label="工作台导航">
     <a href="../" class="nav-name">经营看板</a>
     <div class="nav-right">
-      <button type="button" id="lock" hidden>退出查看</button>
+      <button type="button" id="lock" title="清除此浏览器的查看权限" hidden>退出查看</button>
       <span id="privacy">内部查阅</span>
       <a href="../" class="home">返回首页 <span aria-hidden="true">↗</span></a>
     </div>
   </nav>
   <main>
-    <section id="gate" aria-labelledby="access-title">
+    <p id="opening" role="status">正在打开门店体检表…</p>
+    <section id="gate" hidden aria-labelledby="access-title">
       <div class="gate-title"><div><p class="kicker">STORE CHECKUP</p><h1 id="access-title">门店体检表<span class="title-dot" aria-hidden="true">.</span></h1></div>
         <img class="panda" width="91" height="76" src="./panda.png" alt="熊大爷标志"></div>
       <div class="mountains" aria-hidden="true">
@@ -50,17 +51,15 @@
           </g>
         </svg>
       </div>
-      <form id="unlock" autocomplete="off">
-        <p class="access-desc">按店查看营业额、成本、费用和利润。<br>支持下载单日和近七天的 PDF。</p>
-        <label for="code">内部访问码</label>
-        <div class="pass"><input id="code" type="password" autocomplete="off" placeholder="请输入访问码" autocapitalize="off" spellcheck="false" required aria-describedby="gate-error">
-          <button type="button" id="see" aria-pressed="false" aria-label="显示访问码"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M3 3l18 18"/></svg></button>
-        </div>
-        <button class="primary" id="enter" type="submit">进入查询<svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      <div id="welcome">
+        <p class="access-desc">首次请打开督导链接或选择内部入口文件。<br>以后用这个浏览器就能从首页直接查店。</p>
+        <input id="entry-file" type="file" accept=".html,.htm" hidden aria-label="内部入口文件">
+        <button class="primary" id="enter" type="button">选择内部入口文件<svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <button class="primary" id="retry" type="button" hidden>重新加载</button>
         <p id="gate-error" role="alert"></p>
-      </form>
-      <noscript>请在启用 JavaScript 的浏览器中打开体检表。</noscript>
+      </div>
     </section>
+    <noscript>请在启用 JavaScript 的浏览器中打开体检表。</noscript>
     <article id="viewer" hidden>
       <header class="mast">
         <div class="mast-copy">
