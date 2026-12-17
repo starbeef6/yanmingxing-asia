@@ -12,34 +12,23 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 input:focus,h1:focus{outline:0}
 button svg,a svg,.navigation svg,.search svg{height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
 [hidden]{display:none!important}
-button.primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:white;border:1px solid var(--green);font-size:15px;font-weight:600;border-radius:8px;padding:0 18px;min-height:46px;white-space:nowrap;transition:background .2s}
-button.primary:hover{background:#08493e}
 .shell{width:min(1060px,calc(100% - 64px));margin:0 auto 48px}
-.navigation,.navigation a,.navigation span,.gate-title,.mast,.finder,.subheading,.timing,.switch,.secname,.identity,.search,#choices button,.share>div,footer{display:flex;align-items:center}
-.navigation,.gate-title,.mast,.subheading,.timing,.secname,.share>div,footer{justify-content:space-between}
+.navigation,.navigation a,.navigation span,.mast,.finder,.subheading,.timing,.switch,.secname,.identity,.search,#choices button,.share>div,footer{display:flex;align-items:center}
+.navigation,.mast,.subheading,.timing,.secname,.share>div,footer{justify-content:space-between}
 .navigation{height:66px;font-size:14px;color:var(--muted);font-weight:500}
 .navigation a,.navigation span{gap:7px}
 .navigation a:hover,.navigation button:hover,.return:hover,.extra:hover,.back:hover{text-decoration:underline;text-underline-offset:4px}
 .navigation span svg{width:15px}
 main{display:block}
-#gate,#viewer{background:var(--paper);border:1px solid var(--line)}
-#gate{isolation:isolate;position:relative;padding:clamp(32px,5vw,66px) clamp(26px,6.3vw,88px) clamp(32px,7.3vw,90px);overflow:hidden;min-height:518px;border-top:3px solid var(--ink)}
-.gate-title,.mast{gap:14px}
+#viewer{background:var(--paper);border:1px solid var(--line)}
+.mast{gap:14px}
 .panda{object-fit:contain;flex:0 0 auto}
 .brand{color:var(--red);font-size:15px;font-weight:700;letter-spacing:.14em;white-space:nowrap}
 h1{font-family:var(--serif);letter-spacing:.026em;font-size:clamp(34px,5.2vw,54px);line-height:1.25;margin-top:7px;font-weight:800}
-.mountains{position:absolute;z-index:-1;inset:0;pointer-events:none;display:flex;align-items:end;justify-content:end}
-.mountains svg{width:100%;height:auto;display:block}
-#welcome{max-width:348px}
-#opening{font-size:16px;color:var(--muted);padding:40px 0}
-.access-desc{margin:22px 0 22px;color:var(--muted);font-size:16px;line-height:1.85}
 .search{border:1px solid #b4c4be;background:#fffffff5;border-radius:8px}
 .search:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #0c604e10}
 .search input{width:0;min-width:0;flex:1;font-size:16px;outline:none;min-height:45px;line-height:1.2;padding:0 12px}
 .search button{min-width:42px;min-height:42px;display:grid;place-items:center;color:var(--muted)}
-#enter,#retry{min-height:47px;padding:0 22px}
-#gate-error.signed-out{color:var(--green)}
-#gate-error{font-size:14px;min-height:24px;color:var(--red);margin-top:10px}
 #viewer{padding:clamp(20px,4vw,46px) clamp(22px,4.6vw,55px) 32px}
 .mast{padding-bottom:19px;border-bottom:2px solid var(--ink)}
 .identity{gap:12px;flex-wrap:wrap;line-height:1.4}
@@ -67,7 +56,8 @@ h2{font-size:21px;line-height:1.48;letter-spacing:.01em}
 #choices .branches,#choices .entry small,#choices .code{font-size:14px;font-weight:400;line-height:1.65;color:var(--muted)}
 #choices .entry small{display:block;margin-top:2px;font-size:13px}
 #choices .code{letter-spacing:.06em}
-#choices .branches{flex:1}
+#choices .branches{flex:1;display:flex;flex-wrap:wrap;column-gap:1em;row-gap:1px}
+#choices .branches>span{white-space:nowrap}
 #choices.areas .entry{font-size:20px;flex:0 0 115px}
 #choices.areas button{padding:20px 4px}
 #choices svg{height:17px;color:var(--green)}
@@ -148,20 +138,16 @@ body{background:var(--base);font-size:15px}
 .nav-name{color:var(--ink);font-size:16px;font-weight:700;letter-spacing:1px}
 .nav-right{display:flex;align-items:center;gap:18px;font-size:12px;font-weight:400}
 .nav-right .home{gap:8px}
-.nav-right #lock,.nav-right #privacy{padding-right:17px;border-right:1px solid var(--line)}
 #viewer{padding:0;background:none;border:0}
 .mast{padding:0 0 28px;border-bottom:1px solid var(--line)}
 .kicker{font-size:10px;line-height:1.3;letter-spacing:.18em;color:var(--muted);margin:0 0 12px;font-weight:600}
-#viewer h1,#gate h1{font:650 clamp(32px,4vw,52px)/1.15 var(--sans);margin:0;letter-spacing:-.035em}
+#viewer h1{font:650 clamp(32px,4vw,52px)/1.15 var(--sans);margin:0;letter-spacing:-.035em}
 .title-dot{color:var(--green)}
 .mast .panda{width:78px;height:auto}
 .identity{margin-top:14px;gap:11px;font-size:14px;line-height:1.55;align-items:baseline}
 .identity .brand{font-size:14px;letter-spacing:.06em;color:var(--green);font-weight:600}
 #shopName:not(:empty){font-size:14px;line-height:1.25;border-left:1px solid #c3cbbf;padding-left:11px;color:var(--ink);font-weight:550}
 #sn{font-size:13px;color:var(--muted);letter-spacing:.08em}
-#gate{border:1px solid var(--line);border-top:4px solid var(--green);border-radius:20px;max-width:1100px;margin:auto}
-#gate h1{font-size:clamp(36px,4.2vw,56px)}
-#enter,#retry{border-radius:10px}
 .finder{margin:24px 0 0;gap:12px;align-items:stretch}
 .search{border:1px solid #d3dbd1;border-radius:11px;background:var(--paper);min-height:49px;padding-inline:16px 6px}
 .search input{font-size:15px;line-height:1.4}
@@ -304,20 +290,14 @@ footer{border:0;margin-top:17px;padding:0;font-size:12px}
   .navigation{padding:21px 0 25px}
   .nav-name{font-size:15px}
   .nav-right{font-size:12px;gap:12px}
-  .nav-right #lock,.nav-right #privacy{padding-right:12px}
   .mast{padding:0 0 17px;align-items:flex-start;gap:6px}
   .mast .panda{width:53px;margin-top:12px}
   .kicker{margin-bottom:8px;font-size:9px}
-  #viewer h1,#gate h1{font-size:33px}
+  #viewer h1{font-size:33px}
   .identity{gap:6px 8px;margin-top:10px}
   #shopName:not(:empty),.identity .brand{font-size:13px}
   #shopName:not(:empty){padding-left:7px}
   #sn{font-size:11px;letter-spacing:.055em}
-  #gate{padding:30px 20px 93px;min-height:456px}
-  #gate .panda{width:50px}
-  .access-desc{font-size:14px;margin:18px 0 24px}
-  .mountains{overflow:hidden;opacity:.78}
-  .mountains svg{width:130%;flex-shrink:0}
   .finder{margin-top:16px;gap:10px}
   #region{font-size:12px}
   .search #region{font-size:12px;padding:0 9px}
@@ -377,9 +357,7 @@ footer{border:0;margin-top:17px;padding:0;font-size:12px}
 }
 @media(max-width:374px){
   .shell{width:calc(100% - 24px)}
-  #gate{padding-inline:16px}
-  #viewer h1,#gate h1{font-size:29px}
-  .gate-title .panda{width:42px}
+  #viewer h1{font-size:29px}
   .search input{font-size:15px}
   #shopName:not(:empty){font-size:12px}
   .switch button{padding:5px 10px}
