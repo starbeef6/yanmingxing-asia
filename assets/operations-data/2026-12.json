@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
   "start": "2026-12-01",
-  "end": "2026-12-19",
-  "fetchedAt": "2026-12-21T01:42:58Z",
+  "end": "2026-12-20",
+  "fetchedAt": "2026-12-21T01:54:58Z",
   "source": {
     "label": "Navicat 查询导出快照 · 同步后刷新网页读取",
     "mode": "snapshot",
@@ -10,17 +10,17 @@
     "sourceRefreshedAt": null,
     "completenessCheck": "continuous-input-days-and-six-scopes; historical-months-through-month-end",
     "expectedThrough": "2026-12-20",
-    "dataThrough": "2026-12-19",
+    "dataThrough": "2026-12-20",
     "queryTimestampVerified": false,
     "timestampNote": "保留 SQL queried_at；数据库时钟与 UTC+8 标注尚待现场核实，未以本地转换时间替代。",
     "sourceRefreshNote": "输入未提供上游重算或更新时点；查询时间不能替代源更新时点。",
     "sourceRows": {
-      "全国": 18270,
-      "北区": 4442,
-      "西区": 4993,
-      "南区": 5032,
-      "四川地区": 2158,
-      "江苏地区": 1645
+      "全国": 19233,
+      "北区": 4677,
+      "西区": 5256,
+      "南区": 5297,
+      "四川地区": 2272,
+      "江苏地区": 1731
     },
     "operatingStoresDefinition": "所选月内有过正营业额、门店来源1/2/3且月门店状态1/2的去重门店数；历史月表与当前门店表按原SQL合并。门店数未加GMV截止日筛选，统计日期独立于GMV截止日。",
     "operatingStoresMethod": "monthly-positive-gmv-status-1-2-distinct-store-count"
@@ -31,57 +31,57 @@
   "rows": [
     {
       "region": "全国",
-      "gmv": 29198703.09,
-      "storeDays": 16662,
-      "storeAverage": 1752.4128610010803,
+      "gmv": 31157002.46,
+      "storeDays": 17545,
+      "storeAverage": 1775.8337110287832,
       "status": "OK",
-      "operatingStores": 893,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStores": 894,
+      "operatingStoresDate": "2026-12-20"
     },
     {
       "region": "北区",
-      "gmv": 6472388.18,
-      "storeDays": 3966,
-      "storeAverage": 1631.968779626828,
+      "gmv": 6897045.05,
+      "storeDays": 4178,
+      "storeAverage": 1650.8006342747726,
       "status": "OK",
       "operatingStores": 215,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStoresDate": "2026-12-20"
     },
     {
       "region": "西区",
-      "gmv": 8466955.59,
-      "storeDays": 4627,
-      "storeAverage": 1829.9017916576615,
+      "gmv": 9058789.11,
+      "storeDays": 4874,
+      "storeAverage": 1858.5944009027494,
       "status": "OK",
       "operatingStores": 248,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStoresDate": "2026-12-20"
     },
     {
       "region": "南区",
-      "gmv": 8000102.59,
-      "storeDays": 4636,
-      "storeAverage": 1725.6476682484902,
+      "gmv": 8533807.39,
+      "storeDays": 4880,
+      "storeAverage": 1748.7310225409835,
       "status": "OK",
-      "operatingStores": 246,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStores": 247,
+      "operatingStoresDate": "2026-12-20"
     },
     {
       "region": "四川地区",
-      "gmv": 4288800.86,
-      "storeDays": 2032,
-      "storeAverage": 2110.630344488189,
+      "gmv": 4569124.27,
+      "storeDays": 2139,
+      "storeAverage": 2136.1029780271156,
       "status": "OK",
       "operatingStores": 108,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStoresDate": "2026-12-20"
     },
     {
       "region": "江苏地区",
-      "gmv": 1970455.87,
-      "storeDays": 1401,
-      "storeAverage": 1406.4638615274803,
+      "gmv": 2098236.64,
+      "storeDays": 1474,
+      "storeAverage": 1423.4983989145182,
       "status": "OK",
       "operatingStores": 76,
-      "operatingStoresDate": "2026-12-19"
+      "operatingStoresDate": "2026-12-20"
     }
   ],
   "targets": {}
