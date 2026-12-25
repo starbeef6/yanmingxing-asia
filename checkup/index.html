@@ -3,30 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7f8f4">
+<meta name="theme-color" content="#f7f6f0">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="release" content="229ffd31e79099">
+<meta name="release" content="1d05e27b9de41c">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; img-src 'self' data:; connect-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'none'; object-src 'none'">
 <title>门店体检表 · 熊大爷</title>
 <link rel="icon" type="image/png" href="./panda.png">
-<link rel="stylesheet" href="./style.css?v=229ffd31e79099">
-<script type="module" src="./main.js?v=229ffd31e79099"></script>
+<link rel="stylesheet" href="./style.css?v=1d05e27b9de41c">
+<script type="module" src="./main.js?v=1d05e27b9de41c"></script>
 </head>
 <body>
 <div class="shell">
 <nav class="nav"><a href="../" class="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7M3 12h18"/></svg>经营看板</a><span id="asof"></span></nav>
 <main>
 <header class="masthead">
- <div class="title"><div class="brand"><span>熊大爷</span><i></i><span id="identity">单店经营分析</span><span id="sn"></span></div>
- <h1 id="heading" tabindex="-1">门店体检表<span>.</span></h1></div>
+ <div class="title"><p class="kicker" lang="en">STORE CHECKUP</p>
+ <h1 id="heading" tabindex="-1">门店体检表<span>.</span></h1>
+ <div class="brand"><span>熊大爷</span><span id="identity">按大区和事业部查找门店</span><span id="sn"></span></div></div>
  <img src="./panda.png" alt="熊大爷" width="90" height="76" class="panda">
 </header>
 <div class="toolrow" id="tools">
- <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="7.4"/><path d="m16.3 16.3 5 5"/></svg><input id="query" placeholder="输入店名或门店编号，跨大区查找" aria-label="查找门店" autocomplete="off" enterkeyhint="search"><button id="clear" aria-label="清空搜索" hidden>×</button></label>
- <button id="switch" class="secondary" hidden>按大区找店</button>
- <button class="primary" id="download" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>下载本店 PDF</span></button>
+ <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="7.4"/><path d="m16.3 16.3 5 5"/></svg><input id="query" placeholder="输入店名或门店编号，跨大区查找" aria-label="查找门店" autocomplete="off" enterkeyhint="search"><button id="clear" aria-label="清空搜索" hidden>×</button>
+ <button id="switch" class="text" hidden>按大区找店</button></div>
+ <div id="quick" role="group" aria-label="时间范围" hidden></div>
+ <button class="primary" id="download" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>下载单页 PDF</span></button>
 </div>
 <div id="message" role="status" aria-live="polite">正在读取门店目录…</div>
 <noscript>请使用启用了 JavaScript 的浏览器查看门店报告。</noscript>
@@ -36,17 +38,19 @@
   <button class="secondary" id="more" hidden>查看更多门店</button>
 </section>
 <div id="view" hidden>
- <section id="dates" aria-label="选择统计周期">
-  <div id="quick" role="group" aria-label="时间范围"></div>
-  <div id="spec"></div>
-  <div id="rangeError" role="alert" hidden></div>
+ <section id="dates" aria-label="选择统计周期" hidden>
+  <div id="dateOptions" hidden>
+   <div id="otherPeriods" role="group" aria-label="更多周期"></div>
+   <div id="spec"></div>
+   <div id="rangeError" role="alert" hidden></div>
+  </div>
  </section>
  <article id="report"></article>
- <div id="bottom" hidden><div class="save"><div><b>保存这家店的体检表</b><p>报告包含所选日期、渠道、商品摘要和已填的利润目标。</p>
- <label class="tickbox"><input type="checkbox" id="detailed"> 附逐日收支和全部筛选商品</label></div><button id="download2" class="primary">下载本店 PDF</button></div><div class="tail"><span id="pdfStatus" role="status" aria-live="polite"></span><a href="#heading">回到顶部 ↑</a></div></div>
+ <div id="bottom" hidden><div class="save"><div><b>保存完整体检表</b><p>包含经营分析、渠道对比、成本费用、商品摘要和已填写的利润目标。</p>
+ <label class="tickbox"><input type="checkbox" id="detailed"> 附逐日收支和全部筛选商品</label></div><button id="download2" class="primary">下载完整版 PDF</button></div><div class="tail"><span id="pdfStatus" role="status" aria-live="polite"></span><a href="#heading">回到顶部 ↑</a></div></div>
 </div>
 </main>
-<footer><span>熊大爷 · 门店经营参考</span><span id="caption">门店体检表</span></footer>
+<footer><span>门店经营参考 · 月度补录另计</span><span id="caption">门店体检表</span></footer>
 </div>
 </body>
 </html>
